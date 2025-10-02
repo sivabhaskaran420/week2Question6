@@ -1,0 +1,14 @@
+name: My First Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  run-script:
+    steps:
+
+      - name: Print Hello from 22f1000626@ds.study.iitm.ac.in
+        run: echo "This workflow step is owned by 22f1000626@ds.study.iitm.ac.in"
+
